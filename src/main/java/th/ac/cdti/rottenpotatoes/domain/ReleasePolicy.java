@@ -38,7 +38,8 @@ public final class ReleasePolicy {
    * @param releaseDate the release date of the movie
    * // isAllowed: 1.3 ถึง 1.5
    * @param rating the rating, or null when the movie has none
-   * @return true if {@code rating} is present, or if no rating is required on {@code releaseDate}
+   * @return true if and only if {@code rating} is present or no rating is required on
+   * {@code releaseDate}
    * @throws NullPointerException if {@code releaseDate} is null
    */
   public static boolean isAllowed(LocalDate releaseDate, Rating rating) {
