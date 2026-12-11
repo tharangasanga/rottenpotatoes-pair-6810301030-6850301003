@@ -1,0 +1,5 @@
+Role: you are pair programming with me on a Java 25 project; I review every line.
+Implement MovieCatalog.findByRating(Rating) exactly to the Javadoc contract in the attached class.
+Constraints: Java 25, streams as in the rest of the class, unmodifiable result, catalogue order.
+Keep the Javadoc. Then propose JUnit 6 and AssertJ tests in the style of the attached test class.
+Before the code, list the assumptions you make and one alternative design you did not choose.

@@ -1,0 +1,6 @@
+wip: paste the draft of findByRating as given, not yet verified
+
+Draft and its tests pasted unchanged, so that docs/A1.md can point at
+exact lines. Do not merge this commit on its own.
+
+AI-assisted: none (instructor sample draft) — findByRating draft and 2 tests — not verified yet
