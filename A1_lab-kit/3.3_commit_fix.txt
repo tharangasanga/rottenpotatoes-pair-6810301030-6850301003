@@ -1,0 +1,9 @@
+A1: findByRating(Rating) to the committed contract, with sad-path tests
+
+Tests from the Javadoc: <number of your tests>, <who wrote them>.
+Method body: <who wrote it>.
+Defects of the instructor sample draft: <number> made red by these
+tests, <number> more found by reading (docs/A1.md).
+<what you kept from the draft and what you removed, one or two lines>
+
+AI-assisted: none (instructor sample draft) — <what you kept from the draft> — verified by <number> tests, mutant <caught or survived>

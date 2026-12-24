@@ -1,0 +1,6 @@
+A1: contract of MovieCatalog.findByRating(Rating), before any code
+
+Javadoc and a stub that throws UnsupportedOperationException, nothing
+else: unmodifiable result, catalogue order, empty list when none, and a
+NullPointerException naming rating when rating is null. Contract text
+from the A1 lab kit, committed by the pair; no assistant involved.
